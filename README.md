@@ -30,11 +30,11 @@
 ### 03 — 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [에이전트가 하루에 찍은 스크린샷 30여 장 — 토큰은 어디서 새고 있었나](https://sihhub.github.io/blog/posts/agent-screenshots-token-cost/)
+- [미리 알림 읽기가 22초에서 16분까지 널뛰던 일 — 앱을 거치지 않고 1초로](https://sihhub.github.io/blog/posts/reminders-sync-applescript-to-eventkit/)
+- [저장된 토큰 없이 바꾼 npm 배포가 막힌 이유 — PATH에 끼어든 npm 10](https://sihhub.github.io/blog/posts/npm-trusted-publishing-path-npm10/)
 - [스트리밍 UI에 「여러 개 뽑아서 고르기」를 붙이기 — 요청을 나누자 중지·재생성·부분 실패가 따라왔다](https://sihhub.github.io/blog/posts/parallel-llm-streams/)
 - [문서가 두 벌이면 언젠가 어긋난다 — SDK 저장소를 문서의 단일 출처로 만든 동기화](https://sihhub.github.io/blog/posts/sdk-docs-single-source-sync/)
-- [GitHub 프로필에 글꼴을 심는 법 — 웹 글꼴이 막히자 글자를 윤곽선으로 그렸다](https://sihhub.github.io/blog/posts/github-profile-svg-fonts/)
-- [숫자는 안 틀리고 문장이 틀린다 — 다 쓴 글 19편을 LLM에 다듬게 한 뒤 검증한 기록](https://sihhub.github.io/blog/posts/llm-polish-what-breaks/)
-- [LLM은 어떻게 돌아가나 — 서버리스에서 안 되고, 브라우저에서는 되는 이유](https://sihhub.github.io/blog/posts/llm-inference-weights-gpu-browser/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>블로그 피드에서 매일 자동으로 갱신됩니다.</sub>
