@@ -30,11 +30,11 @@
 ### 03 — 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [프론트엔드 글에서 고친 설명 네 가지 — 두 달 뒤 둘은 또 맞지 않았다](https://sihhub.github.io/blog/posts/corrected-frontend-claims/)
 - [에이전트가 하루에 찍은 스크린샷 30여 장 — 토큰은 어디서 새고 있었나](https://sihhub.github.io/blog/posts/agent-screenshots-token-cost/)
 - [미리 알림 읽기가 22초에서 16분까지 널뛰던 일 — 앱을 거치지 않고 1초로](https://sihhub.github.io/blog/posts/reminders-sync-applescript-to-eventkit/)
 - [저장된 토큰 없이 바꾼 npm 배포가 막힌 이유 — PATH에 끼어든 npm 10](https://sihhub.github.io/blog/posts/npm-trusted-publishing-path-npm10/)
 - [스트리밍 UI에 「여러 개 뽑아서 고르기」를 붙이기 — 요청을 나누자 중지·재생성·부분 실패가 따라왔다](https://sihhub.github.io/blog/posts/parallel-llm-streams/)
-- [문서가 두 벌이면 언젠가 어긋난다 — SDK 저장소를 문서의 단일 출처로 만든 동기화](https://sihhub.github.io/blog/posts/sdk-docs-single-source-sync/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>블로그 피드에서 매일 자동으로 갱신됩니다.</sub>
