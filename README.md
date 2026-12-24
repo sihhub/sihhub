@@ -30,11 +30,11 @@
 ### 03 — 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [「알아서 푸시해줘」 한마디에 사라진 규칙 — 에이전트에게 문서만으로는 부족했다](https://sihhub.github.io/blog/posts/agent-rules-beyond-docs/)
 - [에러 없이 틀리는 개인 자동화 — 설명하던 문장이 설정이 될 때](https://sihhub.github.io/blog/posts/markdown-config-silent-errors/)
 - [블로그 화면을 닷새에 두 번 바꾼 기록 — 테마를 복사하지 않고 덮어쓸 때 걸린 것](https://sihhub.github.io/blog/posts/chirpy-theme-override/)
 - [프론트엔드 글에서 고친 설명 네 가지 — 두 달 뒤 둘은 또 맞지 않았다](https://sihhub.github.io/blog/posts/corrected-frontend-claims/)
 - [에이전트가 하루에 찍은 스크린샷 30여 장 — 토큰은 어디서 새고 있었나](https://sihhub.github.io/blog/posts/agent-screenshots-token-cost/)
-- [미리 알림 읽기가 22초에서 16분까지 널뛰던 일 — 앱을 거치지 않고 1초로](https://sihhub.github.io/blog/posts/reminders-sync-applescript-to-eventkit/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>블로그 피드에서 매일 자동으로 갱신됩니다.</sub>
