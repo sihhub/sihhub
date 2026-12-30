@@ -30,11 +30,11 @@
 ### 03 — 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [통통 튀는 달리기를 재서 고쳤는데, 재는 법도 틀려 있었다](https://sihhub.github.io/blog/posts/run-stride-measure/)
+- [게임 전투를 2,000번 돌려 맞춘 난이도 — 승률만으로는 부족했던 이유](https://sihhub.github.io/blog/posts/battle-balance-simulator/)
 - [이틀 만에 없앤 매일 기록 폴더 — 개인 저장소에서 안 쓰인 것들과 그 이유](https://sihhub.github.io/blog/posts/abandoned-note-folders/)
 - [「알아서 푸시해줘」 한마디에 사라진 규칙 — 에이전트에게 문서만으로는 부족했다](https://sihhub.github.io/blog/posts/agent-rules-beyond-docs/)
 - [에러 없이 틀리는 개인 자동화 — 설명하던 문장이 설정이 될 때](https://sihhub.github.io/blog/posts/markdown-config-silent-errors/)
-- [블로그 화면을 닷새에 두 번 바꾼 기록 — 테마를 복사하지 않고 덮어쓸 때 걸린 것](https://sihhub.github.io/blog/posts/chirpy-theme-override/)
-- [프론트엔드 글에서 고친 설명 네 가지 — 두 달 뒤 둘은 또 맞지 않았다](https://sihhub.github.io/blog/posts/corrected-frontend-claims/)
 <!-- BLOG-POST-LIST:END -->
 
 <sub>블로그 피드에서 매일 자동으로 갱신됩니다.</sub>
