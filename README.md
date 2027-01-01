@@ -56,9 +56,9 @@
 최근에 쓴 글
 
 <!-- BLOG-POST-LIST:START -->
+- [메일 한 통이 번역되어 앱에 도착하기까지](https://sihhub.github.io/blog/posts/heybunny-newsletter-pipeline/)
 - [통통 튀는 달리기를 재서 고쳤는데, 재는 법도 틀려 있었다](https://sihhub.github.io/blog/posts/run-stride-measure/)
 - [게임 전투를 2,000번 돌려 맞춘 난이도 — 승률만으로는 부족했던 이유](https://sihhub.github.io/blog/posts/battle-balance-simulator/)
-- [이틀 만에 없앤 매일 기록 폴더 — 개인 저장소에서 안 쓰인 것들과 그 이유](https://sihhub.github.io/blog/posts/abandoned-note-folders/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 사이드 프로젝트
