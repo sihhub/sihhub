@@ -77,3 +77,20 @@ Unity로 만들고 있는 3D RPG입니다. 전투를 2,000번 돌려 난이도�
 </td>
 </tr>
 </table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/sihhub/pongdang-island"><img src="./assets/covers/pongdang-island.jpg" width="100%" alt="여섯 캐릭터가 물풍선을 놓고 겨루는 경기 화면"></a>
+<br><a href="https://github.com/sihhub/pongdang-island"><b>퐁당섬</b></a><br>
+2~6명이 실시간으로 겨루는 물풍선 웹 게임입니다. Node.js 서버가 모든 판정을 합니다.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/sihhub/folio-ipad"><img src="./assets/covers/folio.jpg" width="100%" alt="파도 그림을 올가미로 오려 고치는 편집 화면"></a>
+<br><a href="https://github.com/sihhub/folio-ipad"><b>Folio</b></a><br>
+Apple Pencil로 참고 그림을 고쳐 그리는 iPad 앱입니다. Swift와 Metal로 만들었습니다.
+</td>
+</tr>
+</table>
+
+코드 공개: [퐁당섬](https://github.com/sihhub/pongdang-island), [Folio](https://github.com/sihhub/folio-ipad), [Music Prompt Studio](https://github.com/sihhub/music-prompt-studio-web)
